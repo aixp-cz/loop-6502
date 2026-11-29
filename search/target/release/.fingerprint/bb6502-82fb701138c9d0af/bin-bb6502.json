@@ -1,0 +1,1 @@
+{"rustc":222933465615791797,"features":"[]","declared_features":"[]","target":2315786858610103840,"profile":14811082679162050475,"path":4942398508502643691,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release\\.fingerprint\\bb6502-82fb701138c9d0af\\dep-bin-bb6502","checksum":false}}],"rustflags":["-C","target-cpu=native"],"config":9396254390672932401,"compile_kind":0}

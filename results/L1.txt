@@ -1,0 +1,21 @@
+# L=1 threshold=0 bexact=28 cap=0 imms=256 time=0.0s
+# programs=15 rot_dups_skipped=0 bound_skipped=0 exact=15 sampled=0 unresolved=0
+# histogram (top 15 hodnot P: počet programů)
+#   256 : 4
+#   9 : 2
+#   1 : 9
+256 88 0x0000000
+256 c8 0x0000000
+256 ca 0x0000000
+256 e8 0x0000000
+9 2a 0x0000001
+9 6a 0x0000001
+1 0a 0x0000000
+1 18 0x0000000
+1 38 0x0000000
+1 4a 0x0000000
+1 8a 0x0000000
+1 98 0x0000000
+1 a8 0x0000000
+1 aa 0x0000000
+1 b8 0x0000000
